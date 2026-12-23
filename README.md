@@ -61,7 +61,7 @@ The system also includes an AI agent that can select and call Python tools for k
 
 ### Step 1 — Open the notebook
 
-Open `Northstar_IT_Help_Desk_Assistant.ipynb` in Google Colab.
+Open `IT_Help_Desk_Assistant.ipynb` in Google Colab.
 
 ### Step 2 — Configure the knowledge-base URL
 
