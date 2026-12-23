@@ -1,9 +1,9 @@
 #  Employee IT Help Desk Assistant
 
-A bilingual (Arabic/English) AI-powered IT help desk assistant for a fictional organization, Northstar Services. The project demonstrates how Generative AI can help employees understand common IT issues, retrieve internal troubleshooting guidance, and prepare support handoff summaries.
+A bilingual (Arabic/English) AI-powered IT help desk assistant for a fictional organization. The project demonstrates how Generative AI can help employees understand common IT issues, retrieve internal troubleshooting guidance, and prepare support handoff summaries.
 
-> **Project scope:** This is an educational prototype. It provides guidance and triage suggestions only. It does not connect to employee devices or company systems, reset passwords, change device settings, disable security controls, or create real support tickets. Northstar Services and its policies are fictional.
-
+> **Project scope:** This is an educational prototype. It provides guidance and triage suggestions only. It does not connect to employee devices or company systems, reset passwords, change device settings, disable security controls, or create real support tickets.
+NOTE :The knowledge base is a synthetic data.
 ## 1. Project Overview
 
 Employees may encounter network, computer performance, software, hardware, account access, email, and security-related issues. This assistant accepts an employee's question, identifies the issue, retrieves relevant information from an internal IT knowledge base, and provides a response in Arabic or English.
