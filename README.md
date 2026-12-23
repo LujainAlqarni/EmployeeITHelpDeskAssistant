@@ -157,4 +157,3 @@ Note: Due to the LLM provider's daily request limit (Groq API rate limit), the e
 
 This project was developed as part of the Developing Generative AI Solutions (AE-203) training program at [SDAIA Academy](https://github.com/SDAIAAcademy).
 
-This project was developed as part of the Developing Generative AI Solutions (AE-203) training program at [SDAIA Academy](https://github.com/SDAIAAcademy).
